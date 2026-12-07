@@ -1,0 +1,17 @@
+{
+  "_comment": "EXAMPLE DATA only. Sample status notes in the shape you would capture from tesla.com/supercharger-voting or Tesla on X (@TeslaCharging). These are not live Tesla project statuses.",
+  "updates": [
+    {
+      "id": "cuba-nm",
+      "status": "permitted",
+      "note": "Example note: Tesla listed this site as permitted.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "fairplay-co",
+      "status": "under construction",
+      "note": "Example note: Tesla marked this site under construction.",
+      "as_of": "2026-11-20"
+    }
+  ]
+}

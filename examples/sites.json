@@ -1,0 +1,30 @@
+{
+  "_comment": "Example watch list for demonstration. Site names are public Tesla Supercharger vote locations; replace with your own list from tesla.com/supercharger-voting.",
+  "sites": [
+    {
+      "id": "leadville-north-co",
+      "name": "Leadville North, CO",
+      "country": "US"
+    },
+    {
+      "id": "fairplay-co",
+      "name": "Fairplay, CO",
+      "country": "US"
+    },
+    {
+      "id": "co-135-crested-butte-co",
+      "name": "CO 135 Crested Butte, CO",
+      "country": "US"
+    },
+    {
+      "id": "rocky-point-puerto-penasco-mexico",
+      "name": "Rocky Point (Puerto Penasco), Mexico",
+      "country": "Mexico"
+    },
+    {
+      "id": "cuba-nm",
+      "name": "Cuba, NM",
+      "country": "US"
+    }
+  ]
+}

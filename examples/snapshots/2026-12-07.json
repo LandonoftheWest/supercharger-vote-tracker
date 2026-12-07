@@ -1,0 +1,164 @@
+{
+  "_comment": "EXAMPLE DATA only. These vote counts are made up for a demo report. They are not live Tesla figures. Capture a real snapshot from tesla.com/supercharger-voting.",
+  "as_of": "2026-12-07",
+  "source": "Example snapshot in the format you would capture from tesla.com/supercharger-voting",
+  "region": "North America",
+  "sites": [
+    {
+      "id": "example-springfield-north-il",
+      "name": "Example: Springfield North, IL",
+      "country": "US",
+      "votes": 18710
+    },
+    {
+      "id": "example-bozeman-west-mt",
+      "name": "Example: Bozeman West, MT",
+      "country": "US",
+      "votes": 17840
+    },
+    {
+      "id": "example-flagstaff-south-az",
+      "name": "Example: Flagstaff South, AZ",
+      "country": "US",
+      "votes": 17120
+    },
+    {
+      "id": "example-bend-east-or",
+      "name": "Example: Bend East, OR",
+      "country": "US",
+      "votes": 16210
+    },
+    {
+      "id": "example-moab-ut",
+      "name": "Example: Moab, UT",
+      "country": "US",
+      "votes": 15200
+    },
+    {
+      "id": "example-taos-nm",
+      "name": "Example: Taos, NM",
+      "country": "US",
+      "votes": 14980
+    },
+    {
+      "id": "example-durango-co",
+      "name": "Example: Durango, CO",
+      "country": "US",
+      "votes": 14110
+    },
+    {
+      "id": "example-st-george-ut",
+      "name": "Example: St. George, UT",
+      "country": "US",
+      "votes": 13600
+    },
+    {
+      "id": "example-calgary-south-ab",
+      "name": "Example: Calgary South, AB",
+      "country": "Canada",
+      "votes": 13140
+    },
+    {
+      "id": "example-santa-fe-nm",
+      "name": "Example: Santa Fe, NM",
+      "country": "US",
+      "votes": 12820
+    },
+    {
+      "id": "leadville-north-co",
+      "name": "Leadville North, CO",
+      "country": "US",
+      "votes": 13200
+    },
+    {
+      "id": "example-grand-junction-west-co",
+      "name": "Example: Grand Junction West, CO",
+      "country": "US",
+      "votes": 11910
+    },
+    {
+      "id": "example-pueblo-co",
+      "name": "Example: Pueblo, CO",
+      "country": "US",
+      "votes": 11450
+    },
+    {
+      "id": "fairplay-co",
+      "name": "Fairplay, CO",
+      "country": "US",
+      "votes": 11020
+    },
+    {
+      "id": "example-alamosa-co",
+      "name": "Example: Alamosa, CO",
+      "country": "US",
+      "votes": 10510
+    },
+    {
+      "id": "example-farmington-nm",
+      "name": "Example: Farmington, NM",
+      "country": "US",
+      "votes": 10240
+    },
+    {
+      "id": "co-135-crested-butte-co",
+      "name": "CO 135 Crested Butte, CO",
+      "country": "US",
+      "votes": 10650
+    },
+    {
+      "id": "example-show-low-az",
+      "name": "Example: Show Low, AZ",
+      "country": "US",
+      "votes": 9180
+    },
+    {
+      "id": "example-hermosillo-mexico",
+      "name": "Example: Hermosillo, Mexico",
+      "country": "Mexico",
+      "votes": 9040
+    },
+    {
+      "id": "example-page-az",
+      "name": "Example: Page, AZ",
+      "country": "US",
+      "votes": 8510
+    },
+    {
+      "id": "rocky-point-puerto-penasco-mexico",
+      "name": "Rocky Point (Puerto Penasco), Mexico",
+      "country": "Mexico",
+      "votes": 9250
+    },
+    {
+      "id": "example-gallup-nm",
+      "name": "Example: Gallup, NM",
+      "country": "US",
+      "votes": 7800
+    },
+    {
+      "id": "example-montrose-north-co",
+      "name": "Example: Montrose North, CO",
+      "country": "US",
+      "votes": 7550
+    },
+    {
+      "id": "cuba-nm",
+      "name": "Cuba, NM",
+      "country": "US",
+      "votes": 7650
+    },
+    {
+      "id": "example-socorro-nm",
+      "name": "Example: Socorro, NM",
+      "country": "US",
+      "votes": 6510
+    },
+    {
+      "id": "example-paris-north",
+      "name": "Example: Paris North (non-NA, should be ignored)",
+      "country": "France",
+      "votes": 51000
+    }
+  ]
+}
